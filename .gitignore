@@ -1,0 +1,26 @@
+# Ignore dataset (too large to upload)
+dataset/
+asl_alphabet_train/
+asl_alphabet_test/
+
+# Ignore Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+.conda/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore Jupyter checkpoints (if you use notebooks)
+.ipynb_checkpoints/
